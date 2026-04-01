@@ -1,0 +1,14 @@
+{
+  "name": "shortengine",
+  "version": "1.0.0",
+  "description": "Generate YouTube Shorts from a single command. Free, open-source.",
+  "private": false,
+  "type": "module",
+  "scripts": {
+    "generate": "tsx src/generate.ts"
+  },
+  "dependencies": {
+    "tsx": "^4.21.0",
+    "typescript": "^5.7.0"
+  }
+}
